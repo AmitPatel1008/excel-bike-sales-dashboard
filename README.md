@@ -68,7 +68,7 @@ The dashboard provides analysis on:
 
 \## Dashboard Preview
 
-!\[Bike Sales Dashboard](dashboard.png)
+![Bike Sales Dashboard](ScreenShot/dashboard.png)
 
 
 
@@ -82,7 +82,7 @@ The dashboard provides analysis on:
 
 \- `README.md` → Project overview and documentation
 
-\- `dashboard.png` → Dashboard preview image
+\- `ScreenShot/dashboard.png` → Dashboard preview image
 
 
 
